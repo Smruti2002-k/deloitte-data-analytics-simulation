@@ -10,8 +10,8 @@ Completed the Deloitte Australia Data Analytics job simulation on Forage, workin
 Tableau, Excel
 
 ## Key Insights
-- (One line on what the Tableau dashboard showed)
-- (One line on what the Excel analysis showed)
+- Dashboard showed that [X] had the highest [Y]
+- Excel analysis found that [A] was linked to [B]
 
 ## Certificate
 Completion certificate is included in this repository.
